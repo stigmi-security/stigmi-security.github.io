@@ -1,14 +1,28 @@
 @import url('https://fonts.googleapis.com/css2?family=Martian+Mono:wght@100..800&display=swap');
 
 body {
-	main {
-		padding: 60px 30px 30px 30px;
-		font-family: "Martian Mono", monospace;
-	}
-	}
-	nav {
-		ul {
-			list-style-type: none;
+	background-color: #303030;
+	padding: 0 0 0 0;
+	margin: 0 0 0 0;
+}
+main {
+	padding: 60px 30px 30px 30px;
+	font-family: "Martian Mono", monospace;
+	color: #ffffff;
+}
+nav {
+	padding: 0 0 0 0;
+	margin: 0 0 0 0;
+	background-color: #000;
+	ul {
+		list-style-type: none;
+		padding: 0;
+		li {
+			padding: 5;
+			a {
+				color: white;
+				text-decoration: none;
+			}
 		}
 	}
 }
@@ -18,4 +32,8 @@ h1 {
 }
 h2 {
 	padding-top: 30px;
+}
+
+a {
+	color: rgb(128, 128, 255);
 }
