@@ -1,13 +1,15 @@
 @import url('https://fonts.googleapis.com/css2?family=Martian+Mono:wght@100..800&display=swap');
 
-* {
-	font-family: "Martian Mono", monospace;
-}
-
 body {
 	main {
-		/*padding-top: 60px; */
 		padding: 60px 30px 30px 30px;
+		font-family: "Martian Mono", monospace;
+	}
+	}
+	nav {
+		ul {
+			list-style-type: none;
+		}
 	}
 }
 
