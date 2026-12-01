@@ -54,4 +54,25 @@ pre{
 	padding: 5px;
 }
 
+form{
+	input {
+		border-radius: 7px;
+		border-color: #000;
+		background-color: #505050;
+		color: white;
+		border-style: solid;
+		border-width: 2px;
+		padding: 3px;
+	}
+	button {
+		border-radius: 6px;
+		border-color: #000;
+		background-color: #505050;
+		padding: 4px;
+		color: white;
+		border-style: solid;
+		border-width: 2px;
+	}
+}
+
 // Admin login at https://stigmi-security.github.io/challenges/administrator-111.html
